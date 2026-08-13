@@ -1,0 +1,158 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaf7e6;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+h1, h2 {
+    font-family: Georgia, serif;
+}
+h1 {
+    color: darkgreen;
+    font-size: 48px;
+}
+p {
+    font-size: 20px;
+    color: #333;
+}
+button {
+    background-color: forestgreen;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: darkgreen;
+}
+.walk-card {
+    background-color: white;
+    width: 70%;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 10px grey;
+}
+.walk-card h2 {
+    color: forestgreen;
+}
+.walk-card img {
+    width: 80%;
+    max-width: 500px;
+    border-radius: 10px;
+}
+nav {
+    background-color: darkgreen;
+    padding: 15px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+    font-size: 18px;
+}
+.plant-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+.plant-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.plant-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.hero {
+    position: relative;
+    width: 100%;
+    height: 600px;
+    overflow: hidden;
+    margin-top: 50px;
+}
+
+.hero img {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+}
+
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+}
+.feature-box {
+    background-color: white;
+    width: 70%;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 10px grey;
+}
+.home-layout {
+    display: grid;
+    grid-template-columns: 220px 1fr 220px;
+    gap: 30px;
+    align-items: start;
+    margin-top: 30px;
+}
+
+.left-column img {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0px 4px 10px grey;
+}
+
+.fact-box {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 10px grey;
+    text-align: left;
+}
+
+.main-column {
+    width: 100%;
+}
+.bottom-section {
+    display: grid;
+    grid-template-columns: 300px 1fr 250px;
+    gap: 30px;
+    align-items: start;
+    margin-top: 40px;
+}
+
+.side-photo img {
+    width: 100%;
+    height: 500px;
+    min-height: 650px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px grey;
+}
+
+.facts-box {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px grey;
+    text-align: left;
+}
+
+.features {
+    width: 100%;
+}
